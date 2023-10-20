@@ -170,6 +170,8 @@ from typing import List
 import torchvision
 
 
+import utils.transport
+import utils.session
 def pred_and_plot_image(
     model: torch.nn.Module,
     image_path: str,

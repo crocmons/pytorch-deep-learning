@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -171,3 +170,5 @@ flagged/
 # Docs
 .cache
 mkdocs-material-insiders
+config.bat
+node_modules
